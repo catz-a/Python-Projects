@@ -1,0 +1,32 @@
+#Python
+__pycache__/
+.env
+env/
+downloads/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+#OS
+.DS_Store
+Thumbs.db
+
+#venv
+.venv/
+
+#IDE 
+.vscode/
+.idea/
+
+#input files
+Baselight_export_fall2025.txt
+Xytech_fall2025.txt
+
+#Output Files
+thumbnails/
+vimeoHandles/
+output.xlsx
+vimeoInfo.csv
+Vimeo Screenshot.png
